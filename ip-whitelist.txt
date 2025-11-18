@@ -1,4 +1,12 @@
 # Use IP addresses or CIDR notation to whitelist - default has all IPs whitelisted.
 
-0.0.0.0/0
-::/0
+# !!DANGER!! Comment out if you want to allow access to everyone publicly.
+# 0.0.0.0/0
+# ::/0
+
+# Our Metabase Cloud Instance IPs - United States (North Virginia)
+# See: https://www.metabase.com/docs/latest/cloud/ip-addresses-to-whitelist
+# Double confirm from prism metabase entry: https://data.nomix.group/admin/databases/35/edit
+18.207.81.126
+3.211.20.157
+50.17.234.169

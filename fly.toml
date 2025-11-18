@@ -1,3 +1,7 @@
+app = 'prism-fly-mpg-proxy'
+primary_region = 'iad'
+
+[build]
 
 [http_service]
   internal_port = 7000
@@ -20,6 +24,4 @@
     handlers = ['proxy_proto']
 
 [[vm]]
-  memory = '256mb'
-  cpu_kind = 'shared'
-  cpus = 1
+  size = 'shared-cpu-1x'
